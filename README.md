@@ -1,11 +1,14 @@
 # PAIEC entry: subject prior + LLM difficulty rating + three corrections
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.00540-b31b1b.svg)](https://arxiv.org/abs/2612.00540)
+
 Predicts P(an AI system answers a benchmark item correctly) given the labels revealed so far.
 NeurIPS 2026 Predictive AI Evaluation Competition (Stanford AIMS).
 Team: Het Patel, Suki Wang, Dawon Ahn, Vagelis Papalexakis (UC Riverside / USC / Roblox).
 
-Report: *Predicting LLM Benchmark Performance from Few Labels: LLM-Rated Item Difficulty and Hierarchical
-Shrinkage for Cold-Start Evaluation* (TODO: add link). "The report" below means this paper.
+Report: [*Predicting LLM Benchmark Performance from Few Labels: LLM-Rated Item Difficulty and Hierarchical
+Shrinkage for Cold-Start Evaluation*](https://arxiv.org/abs/2612.00540) (arXiv:2612.00540). "The report" below
+means this paper.
 
 The competition scored entries on its own server: it loaded `submission/model.py` and called
 `predict(input, labeled)` on hidden benchmarks. That server may no longer be running. Nothing below needs it:
